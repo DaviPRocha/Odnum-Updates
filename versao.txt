@@ -1,0 +1,4 @@
+versao 1.14.0
+windows Flip-the-Record-v1.14.0-windows.exe 146886656 e597d9cdbf743585ccf1ab01c2f4456280af4d6917b25f975ad61d7a90be192c
+android Flip-the-Record-v1.14.0-android.apk 30855938 4710e8165c1af09ccb37121c2325b567d4c025f1a857e81a85cc8a9752c85766
+assinatura MEYCIQCgxHqbM7dBAfuzupLhXXWGgXpXeEZSZpzLGrSJZ3LspQIhAPKKqFSWsC3+zHCPNtfy6cfMjs8ttMIdkwlrD9JUXuQq
