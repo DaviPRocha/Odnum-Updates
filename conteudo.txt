@@ -1,4 +1,4 @@
-versao 1.16.1
+versao 1.16.2
 nativa 1
-conteudo Flip-the-Record-conteudo-v1.16.1.zip 383977 1e98052340a1adef2fa974e3a899bc8bb7d2e25fa155a81612f742e38d0a3549
-assinatura MEUCIDIm0euNrhqaaco28Uea+/j6cjHkQMRAYmJ3eDJNSKyBAiEA6sd2r32nFKNvcDVphnCA8ra5qUiu9fkLgoGXXBC4MgA=
+conteudo Flip-the-Record-conteudo-v1.16.2.zip 384222 ee6ac2155052993738c7dd4bce0df44dd180291ec9f4f7d0500f4bb490ffa46c
+assinatura MEUCIFgIB/vC86GE8h8qpnEPPVTVEV2nOhF87ykZBy/0Gt+tAiEAsFQAKzy3Iq3Q9gInpsvz7g4yL7dw5uXddBmDjM1pg5A=
