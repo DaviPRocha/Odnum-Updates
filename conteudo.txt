@@ -1,4 +1,4 @@
-versao 1.19.0
+versao 1.19.1
 nativa 1
-conteudo Flip-the-Record-conteudo-v1.19.0.zip 393187 b2c49ae2cbe5438da348978fd24ea7e507fb2e8105934abcf17aca36183cd7c2
-assinatura MEUCIQC1dKXTDWemIPsOJA/MV7vIFWtbWM5Q5vcjw21T6wiCywIgEZjG9AgV4BzgF7e0p3zgNJSoJybDcbiGgXviWpqK1Es=
+conteudo Flip-the-Record-conteudo-v1.19.1.zip 393395 61c30c15f255c3065aefb3e92892ba3ff69374324e3124e98a07bfb3e750b701
+assinatura MEUCIH3mtmxVF/QFW/koq4tOYJw2LGTMz+U1mgysfSyuJYSBAiEAsZLhcn2PR4KEi1uBxNzxzunb3jM2LJc1BnLucbIZkT4=
